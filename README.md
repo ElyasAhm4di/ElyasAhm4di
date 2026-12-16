@@ -66,7 +66,7 @@ Je suis Elyas, développeur et passionné de machine learning. Ce qui m'attire, 
 
 ## Langues
 
-Persan (langue maternelle), français et anglais (B1 avancé).
+Persan/dari (langue maternelle), français et anglais (B1 avancé).
 
 <sub>Je m'aide d'assistants IA pour structurer et relire mon travail.</sub>
 
