@@ -45,7 +45,7 @@ Je suis Elyas, développeur et passionné de machine learning. Ce qui m'attire, 
 
 | Projet | Contenu | Technologies |
 | --- | --- | --- |
-| Jeu de memory | Jeu sans bibliothèque, 3 niveaux, chronomètre, meilleur score enregistré | JavaScript |
+| [Jeu de memory](https://github.com/ElyasAhm4di/Js-memory-game) | Jeu sans bibliothèque, 3 niveaux, chronomètre, meilleur score enregistré | JavaScript |
 
 ## Activité GitHub
 
